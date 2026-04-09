@@ -3,29 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>玩伴星球 PlayPal Planet | 找对人，去哪儿都好玩</title>
+  <title>搭伴儿 | 找对人，去哪儿都好玩</title>
   <meta
     name="description"
-    content="玩伴星球是快乐玩伴的连接器，带你找到一起探店、登山、探险、漫展与旅行的搭子，让每一次出发都有陪伴。"
+    content="搭伴儿是快乐玩伴的连接器，带你找到一起探店、登山、探险、漫展与旅行的搭子，让每一次出发都有陪伴。"
   >
   <meta
     name="keywords"
-    content="搭子,旅游社交,探店,登山,漫展,玩伴星球,PlayPal Planet,兴趣社交,同城活动"
+    content="搭伴儿,搭子,旅游社交,探店,登山,漫展,兴趣社交,同城活动"
   >
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <div class="page-shell">
     <header class="topbar">
-      <a class="brand" href="#hero" aria-label="玩伴星球首页">
-        <span class="brand-mark">P</span>
+      <a class="brand" href="#hero" aria-label="搭伴儿首页">
+        <span class="brand-mark">搭</span>
         <span class="brand-text">
-          <strong>玩伴星球</strong>
-          <small>PlayPal Planet</small>
+          <strong>搭伴儿</strong>
+          <small>Dabaner</small>
         </span>
       </a>
 
-      <nav class="nav">
+      <nav class="nav" aria-label="主导航">
         <a href="#offer">快乐场景</a>
         <a href="#stories">真实瞬间</a>
         <a href="#promise">我们的承诺</a>
@@ -41,7 +41,26 @@
           <span class="orb orb-a"></span>
           <span class="orb orb-b"></span>
           <span class="orb orb-c"></span>
-          <div class="scene-grid">
+        </div>
+
+        <div class="hero-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">快乐玩伴的连接器</p>
+            <h1>找对人，去哪儿都好玩！</h1>
+            <p class="hero-subtitle">探店 · 登山 · 探险 · 漫展，你的搭子正在路上。</p>
+
+            <div class="type-line" aria-live="polite">
+              <span class="type-prefix">今日热词</span>
+              <span class="type-text" id="typed-slogan"></span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="button primary" href="#join">立即预约</a>
+              <a class="button ghost" href="#offer">看看我们能做什么</a>
+            </div>
+          </div>
+
+          <div class="scene-grid reveal" aria-label="快乐场景预览">
             <article class="scene-tile tile-food">
               <span>城市探店</span>
               <strong>火锅、奶茶、深夜食堂</strong>
@@ -57,39 +76,23 @@
           </div>
         </div>
 
-        <div class="hero-copy reveal">
-          <p class="eyebrow">快乐玩伴的连接器</p>
-          <h1>找对人，去哪儿都好玩！</h1>
-          <p class="hero-subtitle">探店 · 登山 · 探险 · 漫展，你的搭子正在路上。</p>
-
-          <div class="type-line" aria-live="polite">
-            <span class="type-prefix">今日热词</span>
-            <span class="type-text" id="typed-slogan"></span>
-          </div>
-
-          <div class="hero-actions">
-            <a class="button primary" href="#join">立即预约</a>
-            <a class="button ghost" href="#offer">看看我们能做什么</a>
-          </div>
-        </div>
-
         <div class="stats-ribbon reveal">
           <div class="stat-card">
             <span>快乐搭子配对成功</span>
-            <strong><b data-counter="12847">0</b> +</strong>
+            <strong><b data-counter="12847">0</b>+</strong>
           </div>
           <div class="stat-card">
             <span>过去 365 天陪伴出发</span>
-            <strong><b data-counter="47000">0</b> +</strong>
+            <strong><b data-counter="47000">0</b>+</strong>
           </div>
           <div class="stat-card">
             <span>新生社团与兴趣小队</span>
-            <strong><b data-counter="800">0</b> +</strong>
+            <strong><b data-counter="800">0</b>+</strong>
           </div>
         </div>
 
         <a class="scroll-cue" href="#offer" aria-label="向下滚动查看更多">
-          <span class="plane">✈</span>
+          <span class="plane">↓</span>
           <span>看看我们能为你做什么</span>
         </a>
       </section>
@@ -240,7 +243,7 @@
 
         <footer class="footer">
           <div>
-            <p class="footer-brand">玩伴星球 PlayPal Planet</p>
+            <p class="footer-brand">搭伴儿</p>
             <p class="footer-slogan">找对人，去哪儿都好玩</p>
           </div>
           <div class="socials" aria-label="社交媒体">
@@ -249,7 +252,7 @@
             <a href="#join" aria-label="小红书">小红书</a>
             <a href="#join" aria-label="抖音">抖音</a>
           </div>
-          <p class="copyright">© 2026 PlayPal Planet 玩伴星球</p>
+          <p class="copyright">© 2026 搭伴儿</p>
         </footer>
       </section>
     </main>
