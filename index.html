@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>玩伴星球 PlayPal Planet | 找对人，去哪儿都好玩</title>
+  <meta
+    name="description"
+    content="玩伴星球是快乐玩伴的连接器，带你找到一起探店、登山、探险、漫展与旅行的搭子，让每一次出发都有陪伴。"
+  >
+  <meta
+    name="keywords"
+    content="搭子,旅游社交,探店,登山,漫展,玩伴星球,PlayPal Planet,兴趣社交,同城活动"
+  >
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#hero" aria-label="玩伴星球首页">
+        <span class="brand-mark">P</span>
+        <span class="brand-text">
+          <strong>玩伴星球</strong>
+          <small>PlayPal Planet</small>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a href="#offer">快乐场景</a>
+        <a href="#stories">真实瞬间</a>
+        <a href="#promise">我们的承诺</a>
+        <a href="#join">预约加入</a>
+      </nav>
+
+      <a class="topbar-cta" href="#join">我要找搭子</a>
+    </header>
+
+    <main class="scroll-shell">
+      <section class="panel hero-panel" id="hero">
+        <div class="hero-backdrop" aria-hidden="true">
+          <span class="orb orb-a"></span>
+          <span class="orb orb-b"></span>
+          <span class="orb orb-c"></span>
+          <div class="scene-grid">
+            <article class="scene-tile tile-food">
+              <span>城市探店</span>
+              <strong>火锅、奶茶、深夜食堂</strong>
+            </article>
+            <article class="scene-tile tile-mountain">
+              <span>山野冒险</span>
+              <strong>日出、露营、徒步、骑行</strong>
+            </article>
+            <article class="scene-tile tile-cos">
+              <span>次元同行</span>
+              <strong>汉服古城、漫展集邮、社团组局</strong>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-copy reveal">
+          <p class="eyebrow">快乐玩伴的连接器</p>
+          <h1>找对人，去哪儿都好玩！</h1>
+          <p class="hero-subtitle">探店 · 登山 · 探险 · 漫展，你的搭子正在路上。</p>
+
+          <div class="type-line" aria-live="polite">
+            <span class="type-prefix">今日热词</span>
+            <span class="type-text" id="typed-slogan"></span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#join">立即预约</a>
+            <a class="button ghost" href="#offer">看看我们能做什么</a>
+          </div>
+        </div>
+
+        <div class="stats-ribbon reveal">
+          <div class="stat-card">
+            <span>快乐搭子配对成功</span>
+            <strong><b data-counter="12847">0</b> +</strong>
+          </div>
+          <div class="stat-card">
+            <span>过去 365 天陪伴出发</span>
+            <strong><b data-counter="47000">0</b> +</strong>
+          </div>
+          <div class="stat-card">
+            <span>新生社团与兴趣小队</span>
+            <strong><b data-counter="800">0</b> +</strong>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#offer" aria-label="向下滚动查看更多">
+          <span class="plane">✈</span>
+          <span>看看我们能为你做什么</span>
+        </a>
+      </section>
+
+      <section class="panel offer-panel" id="offer">
+        <div class="section-heading reveal">
+          <p class="eyebrow">What We Offer</p>
+          <h2>三种场景，同一种开心</h2>
+          <p>一个人也可以出发，但更想让你在每段体验里，都能遇见志趣相投的人。</p>
+        </div>
+
+        <div class="offer-grid">
+          <article class="offer-card reveal">
+            <div class="offer-visual visual-food"></div>
+            <div class="offer-copy">
+              <p class="offer-tag">城市探索</p>
+              <h3>吃货不孤单</h3>
+              <p>一个人吃双人餐太尴尬？找个饭搭子一起炫遍全城。探店、打卡、夜宵局，从此美食有人分享，热量也有人分担。</p>
+            </div>
+          </article>
+
+          <article class="offer-card reveal">
+            <div class="offer-visual visual-nature"></div>
+            <div class="offer-copy">
+              <p class="offer-tag">自然冒险</p>
+              <h3>山顶要有人陪</h3>
+              <p>日出很美，和搭子一起在风里等日出的那一刻更美。登山、徒步、露营、骑行，山野呼唤，我们组队回应。</p>
+            </div>
+          </article>
+
+          <article class="offer-card reveal">
+            <div class="offer-visual visual-anime"></div>
+            <div class="offer-copy">
+              <p class="offer-tag">次元漫游</p>
+              <h3>同好大本营</h3>
+              <p>穿汉服游古城，漫展组团集邮，cos 旅拍也不再社死。你还可以搭建自己的二次元社团，带着同好一起探索未知。</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="offer-footer reveal">在这里，孤独旅行者找到队友，社恐星人遇见好友，灵魂相似的人终将相遇。</p>
+      </section>
+
+      <section class="panel stories-panel" id="stories">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Social Proof</p>
+          <h2>真实快乐瞬间，一眼就想加入</h2>
+          <p>热闹不是包装出来的，是一次次“本来想一个人，结果遇见一群人”的真实发生。</p>
+        </div>
+
+        <div class="stories-layout">
+          <div class="photo-wall reveal" aria-label="快乐瞬间照片墙">
+            <article class="photo-card tall">
+              <span>火锅比耶</span>
+              <strong>今晚的热气和笑声都有人分享</strong>
+            </article>
+            <article class="photo-card wide">
+              <span>山顶日出</span>
+              <strong>举起手机的那一刻，身边全是同频的人</strong>
+            </article>
+            <article class="photo-card">
+              <span>汉服古城</span>
+              <strong>社死瞬间，变成超会玩的合影纪念</strong>
+            </article>
+            <article class="photo-card">
+              <span>露营篝火</span>
+              <strong>陌生人围坐以后，故事一下就开始了</strong>
+            </article>
+            <article class="photo-card wide">
+              <span>漫展集邮</span>
+              <strong>从排队打卡到散场夜聊，搭子越来越像老朋友</strong>
+            </article>
+            <article class="photo-card tall">
+              <span>饭局碰杯</span>
+              <strong>“下次再约”真的会变成下一次出发</strong>
+            </article>
+          </div>
+
+          <div class="testimonials reveal">
+            <article class="voice-card">
+              <p>“本来一个人去泰山，结果遇到了现在的闺蜜。”</p>
+              <span>小鹿，24 岁，第 3 次组队</span>
+            </article>
+            <article class="voice-card">
+              <p>“在汉服社认识了男朋友，现在已经一起环游中国。”</p>
+              <span>阿茶，26 岁，社团成员</span>
+            </article>
+            <article class="voice-card">
+              <p>“社恐第一次参加陌生人饭局，居然一路聊到了凌晨。”</p>
+              <span>大熊，28 岁，破冰勇士</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="trust-ribbon reveal">
+          <p>过去 365 天，我们陪伴了 <b data-counter="47000">0</b>+ 次出发，诞生了 <b data-counter="12000">0</b>+ 对好友，促成了 <b data-counter="800">0</b>+ 个社团。</p>
+        </div>
+      </section>
+
+      <section class="panel promise-panel" id="promise">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Brand Promise</p>
+          <h2>我们想做的，不只是把人凑到一起</h2>
+          <p>真正重要的是，让每一次相遇更放心、更合拍，也更值得被记住。</p>
+        </div>
+
+        <div class="promise-stack">
+          <article class="promise-card reveal">
+            <span class="promise-icon">01</span>
+            <div>
+              <h3>为你找到对的人</h3>
+              <p>不是随便凑数，而是把兴趣、节奏、表达方式更接近的人，送到同一段旅程里。</p>
+            </div>
+          </article>
+          <article class="promise-card reveal">
+            <span class="promise-icon">02</span>
+            <div>
+              <h3>守护每一次相遇</h3>
+              <p>实名认证、信用机制与活动保障并行，让信任从第一次“你好”开始，也延续到每一次出发之后。</p>
+            </div>
+          </article>
+          <article class="promise-card reveal">
+            <span class="promise-icon">03</span>
+            <div>
+              <h3>创造值得回忆的陪伴</h3>
+              <p>从探店到登山，从漫展到探险，让“我们一起”成为故事真正的开头。</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="promise-slogan reveal">陪伴你，为你找到适当的伙伴儿，这是我们的宗旨。</p>
+      </section>
+
+      <section class="panel join-panel" id="join">
+        <div class="join-card reveal">
+          <p class="eyebrow">Join The Joy</p>
+          <h2>你的下一个搭子，可能正在输入...</h2>
+          <p>输入手机号，预约首批用户专属福利。等产品上线时，我们第一时间把快乐发给你。</p>
+
+          <form class="join-form" id="join-form">
+            <label class="sr-only" for="phone">手机号</label>
+            <input id="phone" name="phone" type="tel" placeholder="输入你的手机号，开启快乐旅程" inputmode="numeric">
+            <button type="submit">我要找搭子</button>
+          </form>
+
+          <p class="form-note" id="form-note">即将上线，现在预约首批用户专属福利。</p>
+        </div>
+
+        <footer class="footer">
+          <div>
+            <p class="footer-brand">玩伴星球 PlayPal Planet</p>
+            <p class="footer-slogan">找对人，去哪儿都好玩</p>
+          </div>
+          <div class="socials" aria-label="社交媒体">
+            <a href="#join" aria-label="微信">微信</a>
+            <a href="#join" aria-label="微博">微博</a>
+            <a href="#join" aria-label="小红书">小红书</a>
+            <a href="#join" aria-label="抖音">抖音</a>
+          </div>
+          <p class="copyright">© 2026 PlayPal Planet 玩伴星球</p>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
